@@ -1,7 +1,7 @@
 
 # Server Configuration and  Administration
 
-## Backup 
+## Backup & House Keeping
 Creates a backup of the data managed by Tableau Server. This data includes the Tableau PostgreSQL database (the repository) which contains workbook and user metadata, and extract (.tde or .hyper) files. This data does not include configuration data.
 
 
