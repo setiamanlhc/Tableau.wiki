@@ -52,6 +52,27 @@ Change Ziplog location
 ```
 tsm configuration set -k basefilepath.log_archive -v "<drive>:\new\directory\path"
 ```
+### Cleanup
+
+Cleanup log and temp file older tha 31 days.
+```
+tsm maintenance cleanup -l --log-files-retention 31  -r -t -v -u %tsmadmin% -p %tsmpassword%
+```
+
+options
+-l 
+   Delete log files that are older than the retention-period. Files in the subdirectories under data\tabsvc\logs will be deleted.
+
+--log-files-retention <# of days>
+
+   Delete logs older than this number of days. This command does not apply to temporary files.
+
+-r
+   Clear the Redis cache
+-t
+   Delete all temp files
+
+
 
 ## Enable Offline Map
 
@@ -83,4 +104,7 @@ https://help.tableau.com/current/server/en-us/cli_maintenance_tsm.htm
 
 ## Internal Tables
 https://github.com/isajediknight/Tableau-Server-Postgres-Queries  
+
+## Global Options
+https://help.tableau.com/current/server/en-us/cli_maintenance_tsm.htm#global-options
 
