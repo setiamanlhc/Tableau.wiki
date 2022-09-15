@@ -96,6 +96,11 @@ Disable
 tsm authentication sspi disable 
 tsm pending-changes apply
 
+## Getting SSL Protocol
+
+```
+tsm configuration get -k ssl.protocols
+```
 
 # Resource
 
