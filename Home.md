@@ -101,6 +101,11 @@ tsm pending-changes apply
 ```
 tsm configuration get -k ssl.protocols
 ```
+To test support TSL in the server you can use sslyze.exe by running the command below.
+
+```
+ sslyze.exe full-application-url > output.txt
+```
 
 # Resource
 
