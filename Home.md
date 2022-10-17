@@ -106,6 +106,14 @@ To test support TSL in the server you can use sslyze.exe by running the command 
 ```
  sslyze.exe full-application-url > output.txt
 ```
+## Disable SSL 1.1 in Apache Server
+
+in httpd-ssl.conf file
+```
+SSLProtocol all -TLSv1 -TLSv1.1 -TLSv3
+SSLProxyProtocol all -TLSv1 -TLSv1.1 -TLSv3
+
+```
 
 # Resource
 
